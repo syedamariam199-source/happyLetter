@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+ <html>
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+    <title>Create Your Letter 💌</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💌 Write Your Letter</h1>
+<p class="subtitle">
+Create a special birthday surprise they'll never forget 💗
+</p>
+
+<input type="text" placeholder="Their name" id="name">
+
+<br><br>
+
+<textarea 
+placeholder="Write your birthday message here..."
+id="message"></textarea>
+<br><br>
+
+<label>Add a photo 📸</label>
+<br>
+<input type="file" id="photo" accept="image/*">
+<br><br>
+
+<label>Add music 🎵</label>
+<br>
+<input type="file" id="music" accept="audio/*">
+<br><br>
+
+<button onclick="showLetter()">Create Letter ✨</button>
+
+<div id="confetti"></div>
+
+<script src="script.js"></script> 
+
+</div>
+
+</body>
+
+</html>
+<div id="envelope" onclick="openLetter()">
+    💌
+    <p>Click to open your letter</p>
+</div>
+
+<div class="letter-box" id="letterBox">
+
+<img id="previewPhoto" width="250">
+
+<audio id="previewMusic" controls></audio>
+
+<h2 id="result"></h2>
+
+<p id="letter"></p>
+
+</div>

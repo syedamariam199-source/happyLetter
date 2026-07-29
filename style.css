@@ -1,0 +1,136 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body {
+    background: #fff5fa;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+header{
+    text-align:center;
+    padding:80px 20px;
+}
+
+h1{
+    font-size:65px;
+}
+
+.tagline{
+    font-size:22px;
+    margin-top:20px;
+    color:#666;
+}
+
+button{
+    width:320px;
+    padding:18px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(to right,#ff69b4,#ff8fb8);
+    color:white;
+    font-size:22px;
+    font-weight:600;
+    cursor:pointer;
+    display:block;
+    margin:35px auto;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.mainButton:hover{
+    transform:scale(1.08);
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    padding:70px 20px;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.card h2{
+    font-size:45px;
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+.steps{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.step{
+    margin:25px;
+    font-size:22px;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:gray;
+}
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+input[type="text"], textarea{
+    width:100%;
+    padding:18px;
+    border:2px solid #ffd3e5;
+    border-radius:18px;
+    font-size:18px;
+    margin-top:10px;
+    margin-bottom:25px;
+    outline:none;
+}
+
+input[type="text"]:focus,
+textarea:focus{
+    border-color:#ff6fa8;
+}
+
+textarea {
+    height: 250px;
+}
+h1 {
+    text-align: center;
+    font-size: 70px;
+}
+
+p {
+    text-align: center;
+}
+.subtitle{
+    text-align:center;
+    color:#777;
+    font-size:22px;
+    margin-bottom:40px;
+}
